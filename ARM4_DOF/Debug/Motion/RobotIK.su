@@ -1,0 +1,8 @@
+../Motion/RobotIK.c:35:21:_sq	16	static
+../Motion/RobotIK.c:36:21:_clamp	24	static
+../Motion/RobotIK.c:43:14:_compute_slide	48	static
+../Motion/RobotIK.c:66:13:ik_solve	80	static
+../Motion/RobotIK.c:145:6:ik_forward	56	static
+../Motion/RobotIK.c:169:6:ik_joints_to_units	40	static
+../Motion/RobotIK.c:192:13:ik_move_to	80	static
+../Motion/RobotIK.c:218:13:ik_result_str	16	static

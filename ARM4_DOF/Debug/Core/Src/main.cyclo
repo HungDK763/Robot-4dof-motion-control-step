@@ -1,0 +1,17 @@
+C:/Users/hungdk4/STM32Cube/Repository/STM32Cube_FW_F1_V1.8.7/Drivers/CMSIS/Include/core_cm3.h:1762:34:__NVIC_SystemReset	1
+../Core/Src/main.c:69:14:dbg_get_feed	3
+../Core/Src/main.c:91:6:update_value	1
+../Core/Src/main.c:142:6:move_x	7
+../Core/Src/main.c:197:6:move_z	18
+../Core/Src/main.c:320:6:move_y	18
+../Core/Src/main.c:411:6:thu_hoach	15
+../Core/Src/main.c:488:6:kep	1
+../Core/Src/main.c:494:6:nha_kep	1
+../Core/Src/main.c:502:6:robot_flow	11
+../Core/Src/main.c:570:6:tomato_machine	1
+../Core/Src/main.c:587:5:main	21
+../Core/Src/main.c:724:6:SystemClock_Config	3
+../Core/Src/main.c:743:6:HAL_I2C_MasterTxCpltCallback	2
+../Core/Src/main.c:746:6:HAL_TIM_PeriodElapsedCallback	3
+../Core/Src/main.c:750:6:HAL_UARTEx_RxEventCallback	2
+../Core/Src/main.c:759:6:Error_Handler	1

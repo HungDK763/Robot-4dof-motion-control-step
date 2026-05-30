@@ -1,0 +1,4 @@
+../Motion/visual_servo.c:46:6:visual_servo_init	1
+../Motion/visual_servo.c:55:6:visual_servo_parse_uart	7
+../Motion/visual_servo.c:76:6:visual_servo_process	28
+../Motion/visual_servo.c:265:6:visual_servo_abort	1

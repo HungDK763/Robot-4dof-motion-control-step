@@ -1,0 +1,5 @@
+../Motion/Homing.c:11:20:read_endstop	16	static
+../Motion/Homing.c:43:13:homing_move	64	static
+../Motion/Homing.c:59:13:homing_poll_endstop	24	static
+../Motion/Homing.c:80:6:motion_home_axis	56	static
+../Motion/Homing.c:140:6:motion_home_all	176	static

@@ -1,0 +1,4 @@
+../Motion/Trajectory.c:7:6:traj_start	4
+../Motion/Trajectory.c:52:13:traj_process	9
+../Motion/Trajectory.c:129:6:traj_abort	1
+../Motion/Trajectory.c:138:6:traj_get_current_ee	1

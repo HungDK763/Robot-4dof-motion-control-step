@@ -1,0 +1,5 @@
+../Motion/ik_move.c:37:12:_ik_solve	64	static
+../Motion/ik_move.c:74:13:_ik_to_units	48	static
+../Motion/ik_move.c:88:6:ik_get_current_xyz	64	static
+../Motion/ik_move.c:110:6:ik_move_line	112	static
+../Motion/ik_move.c:152:6:ik_move_line_auto	72	static
